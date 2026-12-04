@@ -1,0 +1,12 @@
+import{j as i}from"./jsx-runtime-BjG_zV1W.js";import{useMDXComponents as n}from"./index-CR-ysAsT.js";import{M as s,C as r,a as e}from"./index-C4upYol1.js";import{T as a,B as m,D as h,W as d,a as c}from"./Tabs.stories-7nwXdd7b.js";import"./index-BVaTkfsr.js";import"./_commonjsHelpers-Cpj98o6Y.js";import"./iframe-6FvdtSb2.js";import"./index-CNGsMlyN.js";import"./index-Bhelpi4i.js";import"./index-Bhqu_tAV.js";import"./index-DeN4tkzB.js";import"./index-BqWt56HC.js";import"./Tabs-CyyIrNAv.js";import"./Tabs-Co8eVdES.js";import"./filterDOMProps-ZE2JjJ7r.js";import"./mergeProps-BolikptB.js";import"./animation-DMZkV2mz.js";import"./useHover-DRTM2P6-.js";import"./useFocusWithin-B2y0-g2l.js";import"./index-BRwMcuml.js";import"./FocusScope-HQqz-iYj.js";import"./useEvent-CgdOuR35.js";import"./ProgressBar-Blkxmfkf.js";import"./useLabel-QzyIfmsE.js";import"./useControlledState-B8koUYCB.js";import"./useListState-E7-2-gzU.js";import"./Select-BQ4xgJBR.js";import"./Select-BQCSFJYH.js";import"./Button-Bpr0gJ-F.js";import"./useFormValidation-91NyKLjY.js";import"./ListBox-CqiDAtBJ.js";import"./Dialog-CpfmcDFl.js";import"./Text-Ds3LAOAK.js";import"./usePreventScroll-B33kZYiM.js";import"./VisuallyHidden-OXTKoEg5.js";import"./useField-TuYdcTrm.js";import"./useFormReset-DzdNvv95.js";import"./Select.styled-B_Vuq-di.js";import"./ScrollShadow.hooks-BC8x-UmR.js";import"./OuterField-CJ_478Bv.js";import"./Typography-Cewaurru.js";import"./index-Doj3HQ5r.js";import"./Popover-2H6-f_EZ.js";import"./index-WPiYv3Ve.js";import"./OverlayContext-cry3RCsh.js";import"./ListBoxItem-BQUIy90h.js";import"./ReactAriaProviders-Bz5XBzo7.js";import"./InputLabelTop-D5iSeGRP.js";import"./InlineAlert-BBYhHxL4.js";import"./TooltipPopover-B-yU32mz.js";import"./InlineTooltipIconButton-CJmi-Vm_.js";import"./Tooltip-D4IPodAs.js";import"./Button-eMXBJE58.js";import"./Spinner-DT3-HStH.js";function p(o){const t={h1:"h1",h2:"h2",h3:"h3",...n(),...o.components};return i.jsxs(i.Fragment,{children:[i.jsx(s,{of:a}),`
+`,i.jsx(t.h1,{id:"tabs",children:"Tabs"}),`
+`,i.jsx(t.h2,{id:"properties",children:"Properties"}),`
+`,i.jsx(r,{of:m}),`
+`,i.jsx(e,{of:m}),`
+`,i.jsx(t.h2,{id:"variants",children:"Variants"}),`
+`,i.jsx(t.h3,{id:"disabled-items",children:"Disabled items"}),`
+`,i.jsx(r,{of:h}),`
+`,i.jsx(t.h3,{id:"with-icon",children:"With icon"}),`
+`,i.jsx(r,{of:d}),`
+`,i.jsx(t.h3,{id:"with-heading",children:"With heading"}),`
+`,i.jsx(r,{of:c})]})}function xi(o={}){const{wrapper:t}={...n(),...o.components};return t?i.jsx(t,{...o,children:i.jsx(p,{...o})}):p(o)}export{xi as default};
